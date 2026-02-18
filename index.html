@@ -3,65 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>MONARCH AI</title>
+    <title>S-RANK HUNTER</title>
     <style>
-        /* Basic styling */
         body {
+            background-color: black;
+            color: white;
             font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-        }
-        .loader {
-            display: none;
-        }
-        /* Gradient background */
-        .gradient-background {
-            background: linear-gradient(45deg, #83a4d4, #b6fbff);
-        }
-        /* Custom cursor */
-        body {
-            cursor: url('custom-cursor.png'), auto;
-        }
-        /* Team section styles */
-        .team {
-            display: flex;
-            justify-content: space-around;
-            padding: 20px;
-        }
-        .team-card {
-            border: 1px solid #ccc;
-            border-radius: 10px;
-            padding: 15px;
             text-align: center;
+        }
+        h1 {
+            text-shadow: 0 0 20px cyan;
+        }
+        .container {
+            border: 5px solid cyan;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 10px;
+            position: relative;
+            box-shadow: 0 0 50px rgba(0, 255, 255, 0.5);
+        }
+        .profile-box {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            border: 2px solid magenta;
+            border-radius: 5px;
+            margin: 10px;
+            box-shadow: 0 0 20px magenta;
+        }
+        .rank-badge {
+            display: inline-block;
+            background-color: yellow;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        .hero {
+            font-size: 2em;
+            margin: 20px 0;
+        }
+        .glow {
+            text-shadow: 0 0 10px cyan, 0 0 20px magenta;
         }
     </style>
 </head>
-<body class="gradient-background">
-    <div class="loader">Loading...</div>
-    <header>
-        <h1>Welcome to MONARCH AI</h1>
-    </header>
-    <section class="team">
-        <div class="team-card">
-            <h2>Adil Chandio</h2>
-            <p>Founder</p>
+<body>
+    <div class="container">
+        <h1 class="hero glow">AWAKEN YOUR POTENTIAL</h1>
+        <div class="profile">
+            <div class="profile-box"></div>
+            <div class="rank-badge">S-RANK</div>
         </div>
-        <div class="team-card">
-            <h2>Hamza Ali Gorar</h2>
-            <p>Founder</p>
-        </div>
-    </section>
-    <section class="contact">
-        <h2>Contact Us</h2>
-        <p>Email: info@monarchai.com</p>
-        <a href="https://www.fiverr.com/adilchandio">Adil's Fiverr</a>
-        <a href="https://www.fiverr.com/hamzaaligorar">Hamza's Fiverr</a>
-    </section>
-    <script>
-        window.addEventListener('load', () => {
-            document.querySelector('.loader').style.display = 'none';
-        });
-    </script>
+    </div>
 </body>
 </html>
